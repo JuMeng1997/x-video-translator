@@ -1,0 +1,66 @@
+#xvt-subtitle-overlay {
+  position: fixed;
+  left: 50%;
+  bottom: 8vh;
+  transform: translateX(-50%);
+  z-index: 2147483647 !important;
+  width: min(88vw, 980px);
+  pointer-events: none;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  text-align: center;
+  isolation: isolate;
+}
+
+#xvt-subtitle-overlay.xvt-fullscreen {
+  position: fixed;
+  bottom: max(7vh, 64px);
+  width: min(92vw, 1120px);
+}
+
+:fullscreen #xvt-subtitle-overlay,
+:-webkit-full-screen #xvt-subtitle-overlay {
+  z-index: 2147483647 !important;
+}
+
+#xvt-subtitle-overlay .xvt-subtitle-lines {
+  display: inline-block;
+  max-width: 100%;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.68);
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  line-height: 1.35;
+}
+
+#xvt-subtitle-overlay .xvt-original {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+#xvt-subtitle-overlay .xvt-translation {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+#xvt-subtitle-overlay .xvt-status {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+#xvt-subtitle-overlay .xvt-log {
+  max-width: min(78vw, 780px);
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+#xvt-subtitle-overlay .xvt-original:empty,
+#xvt-subtitle-overlay .xvt-translation:empty,
+#xvt-subtitle-overlay .xvt-status:empty,
+#xvt-subtitle-overlay .xvt-log:empty {
+  display: none;
+}

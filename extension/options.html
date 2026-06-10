@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>X Video Translator Settings</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>X Video Translator</h1>
+          <p>Local backend and translation API settings</p>
+        </div>
+        <button id="openX" type="button">Open X</button>
+      </header>
+
+      <section>
+        <h2>Backend</h2>
+        <label>
+          <span>Backend URL</span>
+          <input id="backendUrl" type="url" spellcheck="false">
+        </label>
+      </section>
+
+      <section>
+        <h2>Translation API</h2>
+        <label>
+          <span>Provider preset</span>
+          <select id="provider"></select>
+        </label>
+        <label>
+          <span>API base URL</span>
+          <input id="baseUrl" type="url" spellcheck="false" placeholder="https://example.com/v1">
+        </label>
+        <label>
+          <span>API key</span>
+          <input id="apiKey" type="password" spellcheck="false" autocomplete="off" placeholder="Leave empty to keep saved key">
+          <small id="apiKeyHint"></small>
+        </label>
+        <label>
+          <span>Model</span>
+          <input id="model" type="text" spellcheck="false" placeholder="model-name">
+        </label>
+        <label>
+          <span>Default target</span>
+          <select id="targetLanguage">
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+          </select>
+        </label>
+      </section>
+
+      <section>
+        <h2>Check</h2>
+        <label>
+          <span>Sample text</span>
+          <textarea id="sampleText" rows="3">Hello, this is a subtitle translation test.</textarea>
+        </label>
+        <div class="actions">
+          <button id="save" type="button">Save</button>
+          <button id="test" type="button">Test API</button>
+        </div>
+        <pre id="status"></pre>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

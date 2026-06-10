@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>X Video Translator</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>X Video Translator</h1>
+      <label>
+        <span>Backend</span>
+        <input id="backendUrl" type="url" spellcheck="false">
+      </label>
+      <label class="row">
+        <span>Auto start</span>
+        <input id="autoStart" type="checkbox">
+      </label>
+      <label class="row">
+        <span>Show original</span>
+        <input id="showOriginal" type="checkbox">
+      </label>
+      <label class="row">
+        <span>Audio fallback</span>
+        <input id="liveMode" type="checkbox">
+      </label>
+      <label>
+        <span>Target</span>
+        <select id="targetLanguage">
+          <option value="zh-CN">简体中文</option>
+          <option value="zh-TW">繁體中文</option>
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+        </select>
+      </label>
+      <div class="actions">
+        <button id="save">Save</button>
+        <button id="start">Start</button>
+      </div>
+      <div class="actions">
+        <button id="diagnostics" class="secondary">Diagnostics</button>
+        <button id="pageStatus" class="secondary">Page</button>
+      </div>
+      <div class="actions">
+        <button id="liveStart" class="secondary">Live Start</button>
+        <button id="liveStop" class="secondary">Live Stop</button>
+      </div>
+      <button id="settings" class="wide secondary">Settings</button>
+      <p id="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

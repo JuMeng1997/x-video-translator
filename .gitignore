@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+backend/.env
+backend/backend.pid
+backend/data/
+
+node_modules/
+dist/
+build/
+
+.DS_Store
+Thumbs.db
